@@ -1,0 +1,16 @@
+{
+    "name": "Sleek Stadium Dark",
+    "dataColors": ["#00a896", "#ff6f59", "#028090", "#f2545b", "#1f77b4", "#f4a261", "#e76f51", "#2ec4b6"],
+    "background": "#0d1b2a",
+    "foreground": "#e0e1dd",
+    "tableAccent": "#00a896",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [{"show": true, "color": {"solid": {"color": "#1b263b"}}, "transparency": 0}],
+                "border": [{"show": true, "color": {"solid": {"color": "#415a77"}}, "radius": 8}],
+                "visualHeader": [{"show": true}]
+            }
+        }
+    }
+}
